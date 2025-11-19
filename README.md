@@ -1,4 +1,7 @@
 # python
-a=(input("enter the name"))
-print("hello dear",a)
+num= (int(input("enter the number")))
+if num %2 ==0:
+ print("number is even ")
 
+else:
+ print("number is oddd")
